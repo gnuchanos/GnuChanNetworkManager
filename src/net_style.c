@@ -81,7 +81,7 @@ int net_style_load(NetStyle *style, Display *display, int screen,
                                                white);
     unsigned long disabled = net_style_colour(display, screen, "#ff9e64",
                                               white);
-    unsigned long selection = net_style_colour(display, screen, "#5a2a8f",
+    unsigned long selection = net_style_colour(display, screen, "#32143f",
                                                black);
 
     style->background = net_style_colour(display, screen, config->background,

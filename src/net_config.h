@@ -31,7 +31,7 @@
  *     Accent       = "#c77dff"
  *     Connected    = "#9ece6a"
  *     Disabled     = "#ff9e64"
- *     Selection    = "#5a2a8f"
+ *     Selection    = "#32143f"
  */
 #ifndef GNUCHANNET_CONFIG_H
 #define GNUCHANNET_CONFIG_H
